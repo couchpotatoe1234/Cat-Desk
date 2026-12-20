@@ -166,3 +166,30 @@ figcaption {
     transform: translateX(-165px);
     transition: transform 0.4s ease;
 }
+
+#bottom-drawer {
+    bottom: -24px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding-bottom: 30px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(135px);
+    transition: transform 0.4s ease;
+}
+
+#right-drawer {
+    top: 25px;
+    right: -24px;
+    width: 220px;
+    height: 210px;
+    padding-right: 30px;
+    padding-left: 32px;
+}
+
+#right-drawer:hover {
+    transform: translateX(165px);
+    transition: transform 0.4s ease;
+}
